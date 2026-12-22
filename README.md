@@ -1,7 +1,7 @@
 # Acropolis Student Registration Portal
 
 A Core PHP, MySQL (PDO), HTML5, CSS3, Vanilla JavaScript, and Bootstrap 5 web application built for **Acropolis Institute of Technology and Research, Indore, Madhya Pradesh, India** and designed to run locally on **XAMPP**.
-LIVE DEMO - https://acropolis-registration.rf.gd?utm_source=chatgpt.com
+LIVE DEMO - https://acropolis-registration.rf.gd
 ---
 
 ## 1. Project Folder Structure
